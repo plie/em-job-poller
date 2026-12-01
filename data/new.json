@@ -1,1 +1,149 @@
-[]
+[
+ {
+  "id": "gh:stripe:8317310",
+  "company": "Stripe",
+  "category": "fintech",
+  "title": "Engineering Manager, Stream Analytics",
+  "location": "US-Remote",
+  "remote_us": true,
+  "url": "https://stripe.com/jobs/search?gh_jid=8317310",
+  "posted": "2026-11-30",
+  "flags": [
+   "fast-paced"
+  ],
+  "scope_ok": true,
+  "mgmt_years_required": 4,
+  "scope_reason": "",
+  "mgmt_years_preferred": 4,
+  "salary_ranges": [],
+  "salary_top": null,
+  "salary_mine": null,
+  "focus": "backend",
+  "jd_file": "data/jd/gh-stripe-8317310.md",
+  "first_seen": "2026-12-01",
+  "last_seen": "2026-12-01"
+ },
+ {
+  "id": "gh:affirm:8012584003",
+  "company": "Affirm",
+  "category": "fintech",
+  "title": "Manager, Software Engineering (Identity)",
+  "location": "Remote UK",
+  "remote_us": false,
+  "url": "https://job-boards.greenhouse.io/affirm/jobs/8012584003",
+  "posted": "2026-11-30",
+  "flags": [],
+  "scope_ok": true,
+  "mgmt_years_required": 3,
+  "scope_reason": "",
+  "mgmt_years_preferred": null,
+  "salary_ranges": [],
+  "salary_top": null,
+  "salary_mine": null,
+  "focus": "unspecified",
+  "jd_file": "data/jd/gh-affirm-8012584003.md",
+  "first_seen": "2026-12-01",
+  "last_seen": "2026-12-01"
+ },
+ {
+  "id": "gh:chime:8788316002",
+  "company": "Chime",
+  "category": "rails",
+  "title": "Tech Lead Manager, Growth",
+  "location": "San Francisco, CA, USA",
+  "remote_us": false,
+  "url": "https://boards.greenhouse.io/chime/jobs/8788316002?gh_jid=8788316002",
+  "posted": "2026-11-30",
+  "flags": [
+   "hustle"
+  ],
+  "scope_ok": true,
+  "mgmt_years_required": 2,
+  "scope_reason": "",
+  "mgmt_years_preferred": null,
+  "salary_ranges": [
+   {
+    "min": 199000,
+    "max": 275000,
+    "label": "base"
+   }
+  ],
+  "salary_top": {
+   "min": 199000,
+   "max": 275000,
+   "label": "base"
+  },
+  "salary_mine": {
+   "min": 199000,
+   "max": 275000,
+   "label": "base"
+  },
+  "focus": "both",
+  "jd_file": "data/jd/gh-chime-8788316002.md",
+  "first_seen": "2026-12-01",
+  "last_seen": "2026-12-01"
+ },
+ {
+  "id": "gh:gusto:8394496",
+  "company": "Gusto",
+  "category": "rails",
+  "title": "Senior Engineering Manager, Agent and Partner Experiences",
+  "location": "Denver, CO - Hybrid; New York, NY - Hybrid; San Francisco, CA - Hybrid",
+  "remote_us": false,
+  "url": "https://job-boards.greenhouse.io/gusto/jobs/8394496",
+  "posted": "2026-11-30",
+  "flags": [],
+  "scope_ok": false,
+  "mgmt_years_required": 2,
+  "scope_reason": "manages managers",
+  "mgmt_years_preferred": null,
+  "salary_ranges": [
+   {
+    "min": 225000,
+    "max": 279000,
+    "label": "remote"
+   },
+   {
+    "min": 191000,
+    "max": 237000,
+    "label": ""
+   }
+  ],
+  "salary_top": {
+   "min": 225000,
+   "max": 279000,
+   "label": "remote"
+  },
+  "salary_mine": {
+   "min": 191000,
+   "max": 237000,
+   "label": ""
+  },
+  "focus": "backend",
+  "jd_file": "data/jd/gh-gusto-8394496.md",
+  "first_seen": "2026-12-01",
+  "last_seen": "2026-12-01"
+ },
+ {
+  "id": "ab:headway:b0b5fec5-c6a2-44bc-93b5-44bb6b6cf329",
+  "company": "Headway",
+  "category": "vertical-saas",
+  "title": "Senior Engineering Manager - Provider",
+  "location": "New York City",
+  "remote_us": false,
+  "url": "https://jobs.ashbyhq.com/headway/b0b5fec5-c6a2-44bc-93b5-44bb6b6cf329",
+  "posted": "2026-11-30",
+  "flags": [],
+  "scope_ok": true,
+  "mgmt_years_required": null,
+  "scope_reason": "",
+  "mgmt_years_preferred": null,
+  "salary_ranges": [],
+  "salary_top": null,
+  "salary_mine": null,
+  "focus": "backend",
+  "jd_file": "data/jd/ab-headway-b0b5fec5-c6a2-44bc-93b5-44bb6b6cf329.md",
+  "first_seen": "2026-12-01",
+  "last_seen": "2026-12-01"
+ }
+]

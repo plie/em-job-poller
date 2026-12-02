@@ -6,16 +6,9 @@
 ---
 1 in 4 people in the US have a treatable mental health condition, but most providers don't accept insurance, making therapy too expensive for most people. Headway’s mission is to fix this by building a new mental healthcare system everyone can access. We started by solving the biggest barrier to care: insurance. The admin work - credentialing, claims, payment reconciliation - is a nightmare. We've automated that.
 
-
-
 But we're going further. Over 90,000 providers across all 50 states run their practice on our software, serving over 2.6 million patients. We are building the best tools for therapists to run their entire practice, reimagining the experience of finding a therapist, and investing in the platform foundations to enable this at scale, and building much of it with AI. We aren't just a billing layer; we are becoming the platform where care actually happens.
 
-
-
 We're a Series D company with $325M+ in funding (a16z, Accel, Spark Capital, etc.), looking for exceptional people to help us achieve this mission. We want your time here to be the most meaningful experience of your career. Join us, and help change mental healthcare for the better.
-
-
-
 
 ABOUT ENGINEERING AT HEADWAY
 
@@ -51,7 +44,6 @@ Tools we use:
 
  - AI Tools: Cursor, Claude, Eddy (our in-house cloud agent harness)
 
-
 ABOUT THIS ROLE
 
 At Headway, we're building a national network of therapists who accept insurance — and making mental healthcare radically more accessible in the process. Supporting providers isn't just about connecting them with patients — it's about delivering the tools they need to manage their practice with ease, confidence, and compliance.
@@ -59,9 +51,6 @@ At Headway, we're building a national network of therapists who accept insurance
 Our providers are the heart of Headway's mission — and empowering them with an easy-to-use platform is critical to both their success and the quality of care patients receive. Whether it's saving providers time, simplifying scheduling, or ensuring compliance, this role is at the center of our providers' lives. As an engineering leader at Headway, you will be responsible for growing the teams through people development, strategic planning, and hands-on technical support or guidance. You get to play a leading role in defining what and how the teams build, setting up how they operate, support, and ultimately drive best-in-class user experiences that have a measurable impact on our ability to execute and meet the demands of a high growth startup.
 
 This Senior Engineering Manager role leads two pods inside Provider Experience, both focused on the solo practitioners who make up most of our provider network. Practice Management, a new team, improves the tools providers use to manage their practice: calendar, availability, messaging, notifications, and the home page of our EHR. Care Delivery gives providers AI-native tools to deliver the best care. Together they are a core step toward our vision of being the AI-native EHR that insurance-based mental health providers run their whole practice on. As the Senior EM, you will lead the engineering teams across both pods, shape each pod's charter and roadmap, and partner closely with Product, Design, Clinical, Marketing, and the other Provider Experience teams.
-
-
-
 
 WHO YOU ARE
 
@@ -105,7 +94,6 @@ Below are additional experiences we think help engineering managers succeed at H
 
  - BS, MS in Computer Science or related field
 
-
 OUR INTERVIEW PROCESS
 
 After you apply to Headway, here are some details of what to expect during the interview process.
@@ -118,21 +106,12 @@ After you apply to Headway, here are some details of what to expect during the i
 
  - References and the Offer: Our favorite part of the process! We'll send over all of the details, including specifics on employee equity, and congratulatory messages from excited future team members!
 
-
-
-
 COMPREHENSIVE BENEFITS:
 
 Medical, dental, vision, HSA/FSA, 401(k) including match for 2027 (!), Carrot Fertility reimbursement, and paid parental, medical and caregiver leave.
 
-
-
 We believe a team's strength is in its people, and we cannot achieve this mission without a team that reflects the diversity of this problem – across race, ethnicity, gender, sexuality, age, national origin, religion, family status, disability, military status, and experience. Headway is committed to the full inclusion of all qualified individuals. As part of this commitment, Headway will ensure that persons with disabilities are provided with reasonable accommodations. If reasonable accommodation is needed to participate in the job application or interview process, to perform essential job functions, and/or receive other benefits and privileges of employment, please inform the recruiter when they contact you to schedule your interview.
 
-
-
 Headway participates in E-Verify. To learn more, click here. https://www.e-verify.gov/sites/default/files/everify/posters/EVerifyParticipationPoster.pdf
-
-
 
 A notice to Headway applicants: To protect yourself against phishing and recruitment fraud, please note that Headway only accepts applications through our official careers page at https://headway.co/careers. Headway will never refer you to external websites, ask for payment or personal information, or conduct interviews via messaging apps. All official communication will come from a @findheadway.com http://findheadway.com email address. If you are contacted by someone claiming to be from Headway via an unofficial channel, please do not share any information and report it as spam.

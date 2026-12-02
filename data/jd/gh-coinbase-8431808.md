@@ -1,0 +1,52 @@
+# Coinbase — Sr. Manager, Platform and Detection Engineering
+
+- url: https://www.coinbase.com/careers/positions/8431808?gh_jid=8431808
+- location: Remote - USA
+- captured: 2026-12-02
+---
+Ready to do the most impactful work of your career? Coinbase is building the future of finance for people, institutions and their agents, with one place to trade crypto, equities, derivatives and prediction markets, use stablecoins, and connect AI agents with clear controls. The bar is high and the pace is intense, and we like it that way. This isn’t a place for complacency. It’s a place to be pushed past your perceived limits and do the best work of your career. If you’re ready to build the future of finance with a championship team who refuse to settle for “good enough,” you belong here. Coinbase is a remote-first, but not remote-only company. Expect to get together quarterly for in-person working sessions
+
+ As the Head of Detection and Platform Engineering on the Security Operations team, you'll set the technical vision and AI-native roadmap for Coinbase's detection engineering and security data platform capabilities. This team engineers high-fidelity detections for sophisticated adversary TTPs, builds AI-enabled workflows to scale detection development, and conducts purple team exercises to validate defensive posture. You'll lead two critical functions, detection engineering and platform engineering, scaling coverage and visibility across Coinbase's multicloud ecosystem while reducing mean time to detect.
+
+ What you'll do:
+
+ Own the technical strategy, architecture, and multi-year AI-native roadmap for detection engineering and platform engineering, defining how Coinbase scales detection coverage and security telemetry ingestion across cloud, identity, endpoint, and infrastructure environments.
+
+ Lead the full detection lifecycle from threat modeling and coverage assessment through detection design, testing, deployment, tuning, and operational measurement, partnering with Cyber Defense, Insider Threat, Data Protection, and Threat Intelligence to translate adversary tradecraft into actionable detections.
+
+ Build and evolve security data ingestion pipelines and a security data catalog, onboarding new telemetry sources, improving data cost and efficiency, and reducing time-to-detection-readiness.
+
+ Drive AI-enabled detection workflows that identify coverage gaps, accelerate detection development, and improve alert quality, and design purple team exercises to validate detection coverage and prioritize improvements.
+
+ Establish detection quality standards, testing frameworks, documentation requirements, and ownership models that ensure detections are reliable, actionable, and maintainable at scale.
+
+ Raise the engineering bar through technical design reviews, mentoring, and scalable detection-as-code practices that enable engineers and analysts across the security organization to develop effective detections.
+
+ Required Skills and Experience:
+
+ 12+ years in detection engineering, security engineering, incident response, or a related technical security discipline, with 3+ years leading and scaling a detection engineering function leveraging an AI tech stack.
+
+ Principal-level technical leadership, including setting detection strategy, influencing cross-functional partners, and delivering complex security capabilities that scale beyond a single team or system.
+
+ Deep expertise across the full detection lifecycle (threat modeling, coverage assessment, detection design, testing, tuning, deployment, measurement) with hands-on proficiency in detection query languages, SQL, Python, CI/CD, and detection-as-code practices.
+
+ Proven ability to analyze adversary tradecraft (attacker tooling, malware, TTPs, evasion methods) and translate findings into high-fidelity, resilient detection logic that produces actionable signals for investigation and response.
+
+ Experience designing and leading purple team exercises or adversary emulation activities to validate detection coverage, identify control gaps, and prioritize improvements.
+
+ Utilizes generative AI responsibly, maintaining human oversight to deliver business-ready outputs and drive measurable improvements in workflow efficiency, cost, and quality.
+
+ Pay Transparency Notice: Base salary varies by location (see range below). Total compensation may also include equity and bonus eligibility, and benefits (medical, dental, vision, 401(k)). 
+
+ Annual base salary range (excluding equity and bonus):
+ $253,895 — $298,700 USD 
+
+ Application Limit: Candidates may submit a maximum of 3 applications within a 6-month period.
+
+ Equal Opportunity Employer: Coinbase is an Equal Opportunity Employer. All qualified applicants will receive consideration for employment without regard to race, color, religion, sex, sexual orientation, gender identity, national origin, disability, protected veteran status, or genetic information. Applicants with criminal histories will be considered consistent with applicable federal, state, and local laws. 
+
+ US Applicants: View Employee Rights , Know Your Rights , and E-Verify Notice of Participation. 
+
+ Accommodations: If you are an individual with a disability who needs a reasonable accommodation, email us your request and contact info at accommodations[at]coinbase.com. Need screen reading technology? Click here to download a free compatible screen reader and view the tutorial . 
+
+ Data Privacy & Arbitration: By submitting your application, you agree to our Candidate Privacy Notice . US applicants: By submitting your application, you agree to Arbitration of Disputes .

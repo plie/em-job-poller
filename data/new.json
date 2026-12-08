@@ -1,1 +1,131 @@
-[]
+[
+ {
+  "id": "gh:instacart:8458413",
+  "company": "Instacart",
+  "category": "rails",
+  "title": "Engineering Manager - Data Infrastructure, Data Foundations / Data Governance Team",
+  "location": "United States - Remote",
+  "remote_us": true,
+  "url": "https://instacart.careers/job/?gh_jid=8458413",
+  "posted": "2026-12-07",
+  "flags": [
+   "in-person events",
+   "fast-paced"
+  ],
+  "scope_ok": true,
+  "mgmt_years_required": 2,
+  "scope_reason": "",
+  "mgmt_years_preferred": null,
+  "salary_ranges": [
+   {
+    "min": 230000,
+    "max": 242500,
+    "label": "base"
+   },
+   {
+    "min": 220000,
+    "max": 232000,
+    "label": "base"
+   },
+   {
+    "min": 211000,
+    "max": 222500,
+    "label": ""
+   },
+   {
+    "min": 192000,
+    "max": 202500,
+    "label": ""
+   }
+  ],
+  "salary_top": {
+   "min": 230000,
+   "max": 242500,
+   "label": "base"
+  },
+  "salary_mine": {
+   "min": 220000,
+   "max": 232000,
+   "label": "base"
+  },
+  "focus": "backend",
+  "jd_file": "data/jd/gh-instacart-8458413.md",
+  "first_seen": "2026-12-08",
+  "last_seen": "2026-12-08"
+ },
+ {
+  "id": "gh:instacart:8458414",
+  "company": "Instacart",
+  "category": "rails",
+  "title": "Engineering Manager - Data Infrastructure, Data Foundations / Data Governance Team",
+  "location": "Canada - Remote (ON, AB, BC, or NS Only)",
+  "remote_us": false,
+  "url": "https://instacart.careers/job/?gh_jid=8458414",
+  "posted": "2026-12-07",
+  "flags": [
+   "in-person events",
+   "fast-paced"
+  ],
+  "scope_ok": true,
+  "mgmt_years_required": 2,
+  "scope_reason": "",
+  "mgmt_years_preferred": null,
+  "salary_ranges": [
+   {
+    "min": 196000,
+    "max": 207000,
+    "label": "base"
+   }
+  ],
+  "salary_top": {
+   "min": 196000,
+   "max": 207000,
+   "label": "base"
+  },
+  "salary_mine": {
+   "min": 196000,
+   "max": 207000,
+   "label": "base"
+  },
+  "focus": "backend",
+  "jd_file": "data/jd/gh-instacart-8458414.md",
+  "first_seen": "2026-12-08",
+  "last_seen": "2026-12-08"
+ },
+ {
+  "id": "gh:toast:8430331",
+  "company": "Toast",
+  "category": "fintech",
+  "title": "Engineering Manager II, International - Americas Growth",
+  "location": "Toronto, Canada",
+  "remote_us": false,
+  "url": "https://careers.toasttab.com/jobs?gh_jid=8430331",
+  "posted": "2026-12-07",
+  "flags": [],
+  "scope_ok": true,
+  "mgmt_years_required": 3,
+  "scope_reason": "",
+  "mgmt_years_preferred": null,
+  "salary_ranges": [
+   {
+    "min": 160000,
+    "max": 210000,
+    "label": ""
+   }
+  ],
+  "salary_top": {
+   "min": 160000,
+   "max": 210000,
+   "label": ""
+  },
+  "salary_mine": {
+   "min": 160000,
+   "max": 210000,
+   "label": ""
+  },
+  "focus": "both",
+  "jd_file": "data/jd/gh-toast-8430331.md",
+  "first_seen": "2026-12-08",
+  "last_seen": "2026-12-08"
+ }
+]

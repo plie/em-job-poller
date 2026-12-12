@@ -1,24 +1,50 @@
 [
  {
-  "id": "ab:plaid:e9d2fe80-a6b2-4de1-b94e-4fbe023c8efc",
-  "company": "Plaid",
+  "id": "gh:billcom:6288923004",
+  "company": "Bill.com",
   "category": "fintech",
-  "title": "Engineering Manager - Experience",
-  "location": "San Francisco HQ",
+  "title": "Senior Manager, Software Engineering - Payments Platform",
+  "location": "United States",
   "remote_us": false,
-  "url": "https://jobs.ashbyhq.com/plaid/e9d2fe80-a6b2-4de1-b94e-4fbe023c8efc",
-  "posted": "2026-12-10",
-  "flags": [],
+  "url": "https://www.bill.com/job?6288923004&gh_jid=6288923004",
+  "posted": "2026-12-11",
+  "flags": [
+   "fast-paced"
+  ],
   "scope_ok": true,
-  "mgmt_years_required": 1,
+  "mgmt_years_required": 2,
   "scope_reason": "",
   "mgmt_years_preferred": null,
-  "salary_ranges": [],
-  "salary_top": null,
-  "salary_mine": null,
+  "salary_ranges": [
+   {
+    "min": 214100,
+    "max": 267700,
+    "label": "zone 1"
+   },
+   {
+    "min": 192700,
+    "max": 240900,
+    "label": "zone 2"
+   },
+   {
+    "min": 182000,
+    "max": 227500,
+    "label": ""
+   }
+  ],
+  "salary_top": {
+   "min": 214100,
+   "max": 267700,
+   "label": "zone 1"
+  },
+  "salary_mine": {
+   "min": 192700,
+   "max": 240900,
+   "label": "zone 2"
+  },
   "focus": "backend",
-  "jd_file": "data/jd/ab-plaid-e9d2fe80-a6b2-4de1-b94e-4fbe023c8efc.md",
-  "first_seen": "2026-12-11",
-  "last_seen": "2026-12-11"
+  "jd_file": "data/jd/gh-billcom-6288923004.md",
+  "first_seen": "2026-12-12",
+  "last_seen": "2026-12-12"
  }
 ]

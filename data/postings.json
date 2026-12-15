@@ -1,44 +1,5 @@
 [
  {
-  "id": "gh:coinbase:8138031",
-  "company": "Coinbase",
-  "category": "rails",
-  "title": "Engineering Manager, FinHub - Financial Intelligence (Platform)",
-  "location": "Remote - USA",
-  "remote_us": true,
-  "url": "https://www.coinbase.com/careers/positions/8138031?gh_jid=8138031",
-  "posted": "2026-10-30",
-  "flags": [
-   "the environment is intense",
-   "not remote-only"
-  ],
-  "scope_ok": true,
-  "mgmt_years_required": 2,
-  "scope_reason": "",
-  "mgmt_years_preferred": null,
-  "salary_ranges": [
-   {
-    "min": 218025,
-    "max": 256500,
-    "label": "base"
-   }
-  ],
-  "salary_top": {
-   "min": 218025,
-   "max": 256500,
-   "label": "base"
-  },
-  "salary_mine": {
-   "min": 218025,
-   "max": 256500,
-   "label": "base"
-  },
-  "focus": "backend",
-  "jd_file": "data/jd/gh-coinbase-8138031.md",
-  "first_seen": "2026-09-21",
-  "last_seen": "2026-12-14"
- },
- {
   "id": "ab:jobber:2f106ee0-8280-4e77-ba0e-7870d0807363",
   "company": "Jobber",
   "category": "vertical-saas",
@@ -58,7 +19,7 @@
   "focus": "unspecified",
   "jd_file": "data/jd/ab-jobber-2f106ee0-8280-4e77-ba0e-7870d0807363.md",
   "first_seen": "2026-09-21",
-  "last_seen": "2026-12-14"
+  "last_seen": "2026-12-15"
  },
  {
   "id": "ab:kin:e0f8b5f9-2b33-46d6-bf4f-34c16a13e711",
@@ -84,7 +45,7 @@
   "focus": "backend",
   "jd_file": "data/jd/ab-kin-e0f8b5f9-2b33-46d6-bf4f-34c16a13e711.md",
   "first_seen": "2026-09-26",
-  "last_seen": "2026-12-14"
+  "last_seen": "2026-12-15"
  },
  {
   "id": "gh:mercury:6216179004",
@@ -125,7 +86,7 @@
   "focus": "frontend/mobile",
   "jd_file": "data/jd/gh-mercury-6216179004.md",
   "first_seen": "2026-10-03",
-  "last_seen": "2026-12-14"
+  "last_seen": "2026-12-15"
  },
  {
   "id": "gh:mercury:6217141004",
@@ -166,7 +127,7 @@
   "focus": "backend",
   "jd_file": "data/jd/gh-mercury-6217141004.md",
   "first_seen": "2026-10-06",
-  "last_seen": "2026-12-14"
+  "last_seen": "2026-12-15"
  },
  {
   "id": "gh:federato:5444353008",
@@ -204,7 +165,7 @@
   "focus": "backend",
   "jd_file": "data/jd/gh-federato-5444353008.md",
   "first_seen": "2026-10-07",
-  "last_seen": "2026-12-14"
+  "last_seen": "2026-12-15"
  },
  {
   "id": "gh:coinbase:8275226",
@@ -243,29 +204,7 @@
   "focus": "backend",
   "jd_file": "data/jd/gh-coinbase-8275226.md",
   "first_seen": "2026-10-13",
-  "last_seen": "2026-12-14"
- },
- {
-  "id": "ab:headway:6c028013-11bf-4a29-9bb3-fe528db72cb9",
-  "company": "Headway",
-  "category": "vertical-saas",
-  "title": "Senior Engineering Manager, Web Platform",
-  "location": "Remote",
-  "remote_us": true,
-  "url": "https://jobs.ashbyhq.com/headway/6c028013-11bf-4a29-9bb3-fe528db72cb9",
-  "posted": "2026-10-15",
-  "flags": [],
-  "scope_ok": false,
-  "mgmt_years_required": null,
-  "scope_reason": "manages managers",
-  "mgmt_years_preferred": null,
-  "salary_ranges": [],
-  "salary_top": null,
-  "salary_mine": null,
-  "focus": "frontend/mobile",
-  "jd_file": "data/jd/ab-headway-6c028013-11bf-4a29-9bb3-fe528db72cb9.md",
-  "first_seen": "2026-10-16",
-  "last_seen": "2026-12-14"
+  "last_seen": "2026-12-15"
  },
  {
   "id": "ab:headway:91137d3f-1546-4f26-949b-4c079990f5cf",
@@ -289,7 +228,7 @@
   "focus": "backend",
   "jd_file": "data/jd/ab-headway-91137d3f-1546-4f26-949b-4c079990f5cf.md",
   "first_seen": "2026-10-17",
-  "last_seen": "2026-12-14"
+  "last_seen": "2026-12-15"
  },
  {
   "id": "gh:mercury:6235277004",
@@ -330,68 +269,7 @@
   "focus": "unspecified",
   "jd_file": "data/jd/gh-mercury-6235277004.md",
   "first_seen": "2026-10-27",
-  "last_seen": "2026-12-14"
- },
- {
-  "id": "gh:affirm:7701909003",
-  "company": "Affirm",
-  "category": "fintech",
-  "title": "Manager, Software Engineering (Resilience Engineering)",
-  "location": "Remote US",
-  "remote_us": true,
-  "url": "https://job-boards.greenhouse.io/affirm/jobs/7701909003",
-  "posted": "2026-12-01",
-  "flags": [],
-  "scope_ok": true,
-  "mgmt_years_required": null,
-  "scope_reason": "",
-  "mgmt_years_preferred": null,
-  "salary_ranges": [],
-  "salary_top": null,
-  "salary_mine": null,
-  "focus": "backend",
-  "jd_file": "data/jd/gh-affirm-7701909003.md",
-  "first_seen": "2026-10-28",
-  "last_seen": "2026-12-14"
- },
- {
-  "id": "gh:coinbase:8124224",
-  "company": "Coinbase",
-  "category": "rails",
-  "title": "Senior Engineering Manager, Payments Platform",
-  "location": "Remote - USA",
-  "remote_us": true,
-  "url": "https://www.coinbase.com/careers/positions/8124224?gh_jid=8124224",
-  "posted": "2026-10-30",
-  "flags": [
-   "the environment is intense",
-   "not remote-only"
-  ],
-  "scope_ok": false,
-  "mgmt_years_required": 2,
-  "scope_reason": "manages managers",
-  "mgmt_years_preferred": null,
-  "salary_ranges": [
-   {
-    "min": 253895,
-    "max": 298700,
-    "label": "base"
-   }
-  ],
-  "salary_top": {
-   "min": 253895,
-   "max": 298700,
-   "label": "base"
-  },
-  "salary_mine": {
-   "min": 253895,
-   "max": 298700,
-   "label": "base"
-  },
-  "focus": "backend",
-  "jd_file": "data/jd/gh-coinbase-8124224.md",
-  "first_seen": "2026-10-29",
-  "last_seen": "2026-12-14"
+  "last_seen": "2026-12-15"
  },
  {
   "id": "ab:headway:9ef73ae3-ff90-425b-96ef-0f1cb0bfc0c2",
@@ -427,7 +305,7 @@
   "focus": "backend",
   "jd_file": "data/jd/ab-headway-9ef73ae3-ff90-425b-96ef-0f1cb0bfc0c2.md",
   "first_seen": "2026-11-03",
-  "last_seen": "2026-12-14"
+  "last_seen": "2026-12-15"
  },
  {
   "id": "gh:toast:8349440",
@@ -449,7 +327,7 @@
   "focus": "frontend/mobile",
   "jd_file": "data/jd/gh-toast-8349440.md",
   "first_seen": "2026-11-04",
-  "last_seen": "2026-12-14"
+  "last_seen": "2026-12-15"
  },
  {
   "id": "ab:1password:f0100f8b-ca22-4cf3-abd8-fda500de8d9e",
@@ -474,7 +352,7 @@
   "focus": "backend",
   "jd_file": "data/jd/ab-1password-f0100f8b-ca22-4cf3-abd8-fda500de8d9e.md",
   "first_seen": "2026-11-06",
-  "last_seen": "2026-12-14"
+  "last_seen": "2026-12-15"
  },
  {
   "id": "ab:1password:21ed0b81-f2e7-47cf-8f8b-74d2fd2790c1",
@@ -499,7 +377,7 @@
   "focus": "backend",
   "jd_file": "data/jd/ab-1password-21ed0b81-f2e7-47cf-8f8b-74d2fd2790c1.md",
   "first_seen": "2026-11-11",
-  "last_seen": "2026-12-14"
+  "last_seen": "2026-12-15"
  },
  {
   "id": "gh:affirm:8197742003",
@@ -540,7 +418,7 @@
   "focus": "backend",
   "jd_file": "data/jd/gh-affirm-8197742003.md",
   "first_seen": "2026-11-18",
-  "last_seen": "2026-12-14"
+  "last_seen": "2026-12-15"
  },
  {
   "id": "gh:counterpart:4755861005",
@@ -550,7 +428,7 @@
   "location": "Remote (United States)",
   "remote_us": true,
   "url": "https://job-boards.greenhouse.io/counterpart/jobs/4755861005",
-  "posted": "2026-12-09",
+  "posted": "2026-12-14",
   "flags": [],
   "scope_ok": true,
   "mgmt_years_required": 5,
@@ -576,7 +454,7 @@
   "focus": "backend",
   "jd_file": "data/jd/gh-counterpart-4755861005.md",
   "first_seen": "2026-11-20",
-  "last_seen": "2026-12-14"
+  "last_seen": "2026-12-15"
  },
  {
   "id": "gh:lithic:6271487004",
@@ -614,7 +492,7 @@
   "focus": "backend",
   "jd_file": "data/jd/gh-lithic-6271487004.md",
   "first_seen": "2026-11-26",
-  "last_seen": "2026-12-14"
+  "last_seen": "2026-12-15"
  },
  {
   "id": "gh:coinbase:8431808",
@@ -652,7 +530,7 @@
   "focus": "backend",
   "jd_file": "data/jd/gh-coinbase-8431808.md",
   "first_seen": "2026-12-02",
-  "last_seen": "2026-12-14"
+  "last_seen": "2026-12-15"
  },
  {
   "id": "gh:mercury:6278482004",
@@ -693,7 +571,7 @@
   "focus": "unspecified",
   "jd_file": "data/jd/gh-mercury-6278482004.md",
   "first_seen": "2026-12-03",
-  "last_seen": "2026-12-14"
+  "last_seen": "2026-12-15"
  },
  {
   "id": "gh:toast:8403418",
@@ -739,7 +617,7 @@
   "focus": "both",
   "jd_file": "data/jd/gh-toast-8403418.md",
   "first_seen": "2026-12-03",
-  "last_seen": "2026-12-14"
+  "last_seen": "2026-12-15"
  },
  {
   "id": "gh:instacart:8458413",
@@ -793,7 +671,7 @@
   "focus": "backend",
   "jd_file": "data/jd/gh-instacart-8458413.md",
   "first_seen": "2026-12-08",
-  "last_seen": "2026-12-14"
+  "last_seen": "2026-12-15"
  },
  {
   "id": "ab:brightwheel:8341689f-a5ba-4586-b866-841a41718f5e",
@@ -815,7 +693,7 @@
   "focus": "backend",
   "jd_file": "data/jd/ab-brightwheel-8341689f-a5ba-4586-b866-841a41718f5e.md",
   "first_seen": "2026-12-09",
-  "last_seen": "2026-12-14"
+  "last_seen": "2026-12-15"
  },
  {
   "id": "ab:openly:dad24a00-3e14-4564-839c-7254df61ee6e",
@@ -837,7 +715,7 @@
   "focus": "backend",
   "jd_file": "data/jd/ab-openly-dad24a00-3e14-4564-839c-7254df61ee6e.md",
   "first_seen": "2026-12-09",
-  "last_seen": "2026-12-14"
+  "last_seen": "2026-12-15"
  },
  {
   "id": "gh:stripe:8317310",
@@ -861,7 +739,7 @@
   "focus": "backend",
   "jd_file": "data/jd/gh-stripe-8317310.md",
   "first_seen": "2026-12-10",
-  "last_seen": "2026-12-14"
+  "last_seen": "2026-12-15"
  },
  {
   "id": "gh:addepar1:8709078002",
@@ -885,7 +763,7 @@
   "focus": "backend",
   "jd_file": "data/jd/gh-addepar1-8709078002.md",
   "first_seen": "2026-09-21",
-  "last_seen": "2026-12-14"
+  "last_seen": "2026-12-15"
  },
  {
   "id": "ab:airwallex:65c33a72-d6e5-4fe3-b39b-048b08e411e0",
@@ -907,7 +785,7 @@
   "focus": "backend",
   "jd_file": "data/jd/ab-airwallex-65c33a72-d6e5-4fe3-b39b-048b08e411e0.md",
   "first_seen": "2026-09-21",
-  "last_seen": "2026-12-14"
+  "last_seen": "2026-12-15"
  },
  {
   "id": "gh:brex:8641195002",
@@ -929,51 +807,7 @@
   "focus": "unspecified",
   "jd_file": "data/jd/gh-brex-8641195002.md",
   "first_seen": "2026-09-21",
-  "last_seen": "2026-12-14"
- },
- {
-  "id": "gh:brex:8623291002",
-  "company": "Brex",
-  "category": "fintech",
-  "title": "Engineering Manager, Travel",
-  "location": "Seattle, Washington, United States",
-  "remote_us": false,
-  "url": "https://www.brex.com/careers/8623291002?gh_jid=8623291002",
-  "posted": "2026-12-01",
-  "flags": [],
-  "scope_ok": true,
-  "mgmt_years_required": null,
-  "scope_reason": "",
-  "mgmt_years_preferred": null,
-  "salary_ranges": [],
-  "salary_top": null,
-  "salary_mine": null,
-  "focus": "unspecified",
-  "jd_file": "data/jd/gh-brex-8623291002.md",
-  "first_seen": "2026-09-21",
-  "last_seen": "2026-12-14"
- },
- {
-  "id": "gh:brex:8641189002",
-  "company": "Brex",
-  "category": "fintech",
-  "title": "Engineering Manager, Travel",
-  "location": "New York, New York, United States",
-  "remote_us": false,
-  "url": "https://www.brex.com/careers/8641189002?gh_jid=8641189002",
-  "posted": "2026-12-01",
-  "flags": [],
-  "scope_ok": true,
-  "mgmt_years_required": null,
-  "scope_reason": "",
-  "mgmt_years_preferred": null,
-  "salary_ranges": [],
-  "salary_top": null,
-  "salary_mine": null,
-  "focus": "unspecified",
-  "jd_file": "data/jd/gh-brex-8641189002.md",
-  "first_seen": "2026-09-21",
-  "last_seen": "2026-12-14"
+  "last_seen": "2026-12-15"
  },
  {
   "id": "gh:brex:8641194002",
@@ -995,7 +829,51 @@
   "focus": "unspecified",
   "jd_file": "data/jd/gh-brex-8641194002.md",
   "first_seen": "2026-09-21",
-  "last_seen": "2026-12-14"
+  "last_seen": "2026-12-15"
+ },
+ {
+  "id": "gh:brex:8641189002",
+  "company": "Brex",
+  "category": "fintech",
+  "title": "Engineering Manager, Travel",
+  "location": "New York, New York, United States",
+  "remote_us": false,
+  "url": "https://www.brex.com/careers/8641189002?gh_jid=8641189002",
+  "posted": "2026-12-01",
+  "flags": [],
+  "scope_ok": true,
+  "mgmt_years_required": null,
+  "scope_reason": "",
+  "mgmt_years_preferred": null,
+  "salary_ranges": [],
+  "salary_top": null,
+  "salary_mine": null,
+  "focus": "unspecified",
+  "jd_file": "data/jd/gh-brex-8641189002.md",
+  "first_seen": "2026-09-21",
+  "last_seen": "2026-12-15"
+ },
+ {
+  "id": "gh:brex:8623291002",
+  "company": "Brex",
+  "category": "fintech",
+  "title": "Engineering Manager, Travel",
+  "location": "Seattle, Washington, United States",
+  "remote_us": false,
+  "url": "https://www.brex.com/careers/8623291002?gh_jid=8623291002",
+  "posted": "2026-12-01",
+  "flags": [],
+  "scope_ok": true,
+  "mgmt_years_required": null,
+  "scope_reason": "",
+  "mgmt_years_preferred": null,
+  "salary_ranges": [],
+  "salary_top": null,
+  "salary_mine": null,
+  "focus": "unspecified",
+  "jd_file": "data/jd/gh-brex-8623291002.md",
+  "first_seen": "2026-09-21",
+  "last_seen": "2026-12-15"
  },
  {
   "id": "gh:chime:8525743002",
@@ -1021,7 +899,7 @@
   "focus": "backend",
   "jd_file": "data/jd/gh-chime-8525743002.md",
   "first_seen": "2026-09-21",
-  "last_seen": "2026-12-14"
+  "last_seen": "2026-12-15"
  },
  {
   "id": "gh:chime:8795524002",
@@ -1045,7 +923,7 @@
   "focus": "unspecified",
   "jd_file": "data/jd/gh-chime-8795524002.md",
   "first_seen": "2026-09-21",
-  "last_seen": "2026-12-14"
+  "last_seen": "2026-12-15"
  },
  {
   "id": "gh:chime:8535340002",
@@ -1069,7 +947,7 @@
   "focus": "backend",
   "jd_file": "data/jd/gh-chime-8535340002.md",
   "first_seen": "2026-09-21",
-  "last_seen": "2026-12-14"
+  "last_seen": "2026-12-15"
  },
  {
   "id": "gh:figma:5807963004",
@@ -1105,7 +983,7 @@
   "focus": "backend",
   "jd_file": "data/jd/gh-figma-5807963004.md",
   "first_seen": "2026-09-21",
-  "last_seen": "2026-12-14"
+  "last_seen": "2026-12-15"
  },
  {
   "id": "gh:figma:5722244004",
@@ -1141,7 +1019,7 @@
   "focus": "backend",
   "jd_file": "data/jd/gh-figma-5722244004.md",
   "first_seen": "2026-09-21",
-  "last_seen": "2026-12-14"
+  "last_seen": "2026-12-15"
  },
  {
   "id": "gh:figma:6008752004",
@@ -1179,7 +1057,7 @@
   "focus": "backend",
   "jd_file": "data/jd/gh-figma-6008752004.md",
   "first_seen": "2026-09-21",
-  "last_seen": "2026-12-14"
+  "last_seen": "2026-12-15"
  },
  {
   "id": "gh:gitlab:8636648002",
@@ -1201,45 +1079,7 @@
   "focus": "backend",
   "jd_file": "data/jd/gh-gitlab-8636648002.md",
   "first_seen": "2026-09-21",
-  "last_seen": "2026-12-14"
- },
- {
-  "id": "ab:harperinsure:081b2871-a11f-4d89-b6fe-922a12dcfb2e",
-  "company": "Harper",
-  "category": "insurtech",
-  "title": "Engineering Manager/TLM, Platform",
-  "location": "San Francisco",
-  "remote_us": false,
-  "url": "https://jobs.ashbyhq.com/harperinsure/081b2871-a11f-4d89-b6fe-922a12dcfb2e",
-  "posted": "2026-08-31",
-  "flags": [
-   "do the work yourself"
-  ],
-  "scope_ok": true,
-  "mgmt_years_required": 2,
-  "scope_reason": "",
-  "mgmt_years_preferred": null,
-  "salary_ranges": [
-   {
-    "min": 225000,
-    "max": 275000,
-    "label": ""
-   }
-  ],
-  "salary_top": {
-   "min": 225000,
-   "max": 275000,
-   "label": ""
-  },
-  "salary_mine": {
-   "min": 225000,
-   "max": 275000,
-   "label": ""
-  },
-  "focus": "backend",
-  "jd_file": "data/jd/ab-harperinsure-081b2871-a11f-4d89-b6fe-922a12dcfb2e.md",
-  "first_seen": "2026-09-21",
-  "last_seen": "2026-12-14"
+  "last_seen": "2026-12-15"
  },
  {
   "id": "gh:intercom:7784684",
@@ -1261,7 +1101,7 @@
   "focus": "backend",
   "jd_file": "data/jd/gh-intercom-7784684.md",
   "first_seen": "2026-09-21",
-  "last_seen": "2026-12-14"
+  "last_seen": "2026-12-15"
  },
  {
   "id": "ab:plaid:3b205208-b07b-4acd-8abc-09f0fd0f88f1",
@@ -1283,7 +1123,7 @@
   "focus": "frontend/mobile",
   "jd_file": "data/jd/ab-plaid-3b205208-b07b-4acd-8abc-09f0fd0f88f1.md",
   "first_seen": "2026-09-21",
-  "last_seen": "2026-12-14"
+  "last_seen": "2026-12-15"
  },
  {
   "id": "ab:plaid:99398882-3594-46ce-9fa6-98fed631b3c6",
@@ -1305,7 +1145,7 @@
   "focus": "backend",
   "jd_file": "data/jd/ab-plaid-99398882-3594-46ce-9fa6-98fed631b3c6.md",
   "first_seen": "2026-09-21",
-  "last_seen": "2026-12-14"
+  "last_seen": "2026-12-15"
  },
  {
   "id": "ab:plaid:c9e63b56-5382-4438-ad2d-1b1ccd29c57a",
@@ -1327,7 +1167,7 @@
   "focus": "unspecified",
   "jd_file": "data/jd/ab-plaid-c9e63b56-5382-4438-ad2d-1b1ccd29c57a.md",
   "first_seen": "2026-09-21",
-  "last_seen": "2026-12-14"
+  "last_seen": "2026-12-15"
  },
  {
   "id": "gh:signifyd95:8130353",
@@ -1351,7 +1191,7 @@
   "focus": "backend",
   "jd_file": "data/jd/gh-signifyd95-8130353.md",
   "first_seen": "2026-09-21",
-  "last_seen": "2026-12-14"
+  "last_seen": "2026-12-15"
  },
  {
   "id": "gh:stripe:7943804",
@@ -1373,7 +1213,7 @@
   "focus": "backend",
   "jd_file": "data/jd/gh-stripe-7943804.md",
   "first_seen": "2026-09-21",
-  "last_seen": "2026-12-14"
+  "last_seen": "2026-12-15"
  },
  {
   "id": "gh:stripe:7947546",
@@ -1395,7 +1235,7 @@
   "focus": "backend",
   "jd_file": "data/jd/gh-stripe-7947546.md",
   "first_seen": "2026-09-21",
-  "last_seen": "2026-12-14"
+  "last_seen": "2026-12-15"
  },
  {
   "id": "gh:stripe:8205280",
@@ -1417,7 +1257,7 @@
   "focus": "backend",
   "jd_file": "data/jd/gh-stripe-8205280.md",
   "first_seen": "2026-09-21",
-  "last_seen": "2026-12-14"
+  "last_seen": "2026-12-15"
  },
  {
   "id": "gh:stripe:8165515",
@@ -1439,7 +1279,7 @@
   "focus": "backend",
   "jd_file": "data/jd/gh-stripe-8165515.md",
   "first_seen": "2026-09-21",
-  "last_seen": "2026-12-14"
+  "last_seen": "2026-12-15"
  },
  {
   "id": "lv:wealthfront:5cead124-1663-4ae2-9c28-708e1dee1ad7",
@@ -1461,7 +1301,7 @@
   "focus": "unspecified",
   "jd_file": "data/jd/lv-wealthfront-5cead124-1663-4ae2-9c28-708e1dee1ad7.md",
   "first_seen": "2026-09-21",
-  "last_seen": "2026-12-14"
+  "last_seen": "2026-12-15"
  },
  {
   "id": "gh:addepar1:8816123002",
@@ -1497,7 +1337,7 @@
   "focus": "backend",
   "jd_file": "data/jd/gh-addepar1-8816123002.md",
   "first_seen": "2026-09-23",
-  "last_seen": "2026-12-14"
+  "last_seen": "2026-12-15"
  },
  {
   "id": "gh:vercel:6115908004",
@@ -1533,7 +1373,7 @@
   "focus": "both",
   "jd_file": "data/jd/gh-vercel-6115908004.md",
   "first_seen": "2026-09-23",
-  "last_seen": "2026-12-14"
+  "last_seen": "2026-12-15"
  },
  {
   "id": "gh:toast:8233456",
@@ -1555,7 +1395,7 @@
   "focus": "backend",
   "jd_file": "data/jd/gh-toast-8233456.md",
   "first_seen": "2026-09-26",
-  "last_seen": "2026-12-14"
+  "last_seen": "2026-12-15"
  },
  {
   "id": "gh:stripe:8234252",
@@ -1577,7 +1417,7 @@
   "focus": "backend",
   "jd_file": "data/jd/gh-stripe-8234252.md",
   "first_seen": "2026-09-28",
-  "last_seen": "2026-12-14"
+  "last_seen": "2026-12-15"
  },
  {
   "id": "lv:finix:f1dbf40c-753a-429c-af14-a1d6ec6147df",
@@ -1599,7 +1439,7 @@
   "focus": "unspecified",
   "jd_file": "data/jd/lv-finix-f1dbf40c-753a-429c-af14-a1d6ec6147df.md",
   "first_seen": "2026-09-29",
-  "last_seen": "2026-12-14"
+  "last_seen": "2026-12-15"
  },
  {
   "id": "gh:robinhood:8205579",
@@ -1640,7 +1480,7 @@
   "focus": "backend",
   "jd_file": "data/jd/gh-robinhood-8205579.md",
   "first_seen": "2026-09-29",
-  "last_seen": "2026-12-14"
+  "last_seen": "2026-12-15"
  },
  {
   "id": "gh:addepar1:8853131002",
@@ -1662,7 +1502,7 @@
   "focus": "backend",
   "jd_file": "data/jd/gh-addepar1-8853131002.md",
   "first_seen": "2026-10-06",
-  "last_seen": "2026-12-14"
+  "last_seen": "2026-12-15"
  },
  {
   "id": "gh:chime:8692366002",
@@ -1701,7 +1541,7 @@
   "focus": "backend",
   "jd_file": "data/jd/gh-chime-8692366002.md",
   "first_seen": "2026-10-08",
-  "last_seen": "2026-12-14"
+  "last_seen": "2026-12-15"
  },
  {
   "id": "gh:coinbase:8265918",
@@ -1726,7 +1566,7 @@
   "focus": "backend",
   "jd_file": "data/jd/gh-coinbase-8265918.md",
   "first_seen": "2026-10-09",
-  "last_seen": "2026-12-14"
+  "last_seen": "2026-12-15"
  },
  {
   "id": "ab:relayfi:88630276-68bc-4383-8229-3cb435b4ae11",
@@ -1751,7 +1591,7 @@
   "focus": "backend",
   "jd_file": "data/jd/ab-relayfi-88630276-68bc-4383-8229-3cb435b4ae11.md",
   "first_seen": "2026-10-09",
-  "last_seen": "2026-12-14"
+  "last_seen": "2026-12-15"
  },
  {
   "id": "gh:stripe:7769005",
@@ -1773,7 +1613,7 @@
   "focus": "backend",
   "jd_file": "data/jd/gh-stripe-7769005.md",
   "first_seen": "2026-10-14",
-  "last_seen": "2026-12-14"
+  "last_seen": "2026-12-15"
  },
  {
   "id": "ab:airwallex:a4a0c074-1f3f-4f17-b824-98cae00d8e41",
@@ -1795,7 +1635,7 @@
   "focus": "backend",
   "jd_file": "data/jd/ab-airwallex-a4a0c074-1f3f-4f17-b824-98cae00d8e41.md",
   "first_seen": "2026-10-15",
-  "last_seen": "2026-12-14"
+  "last_seen": "2026-12-15"
  },
  {
   "id": "gh:justworks:8180003",
@@ -1819,7 +1659,7 @@
   "focus": "backend",
   "jd_file": "data/jd/gh-justworks-8180003.md",
   "first_seen": "2026-10-16",
-  "last_seen": "2026-12-14"
+  "last_seen": "2026-12-15"
  },
  {
   "id": "gh:justworks:8179986",
@@ -1857,7 +1697,7 @@
   "focus": "unspecified",
   "jd_file": "data/jd/gh-justworks-8179986.md",
   "first_seen": "2026-10-16",
-  "last_seen": "2026-12-14"
+  "last_seen": "2026-12-15"
  },
  {
   "id": "gh:justworks:8179992",
@@ -1881,7 +1721,7 @@
   "focus": "unspecified",
   "jd_file": "data/jd/gh-justworks-8179992.md",
   "first_seen": "2026-10-16",
-  "last_seen": "2026-12-14"
+  "last_seen": "2026-12-15"
  },
  {
   "id": "gh:justworks:8179993",
@@ -1905,7 +1745,7 @@
   "focus": "backend",
   "jd_file": "data/jd/gh-justworks-8179993.md",
   "first_seen": "2026-10-16",
-  "last_seen": "2026-12-14"
+  "last_seen": "2026-12-15"
  },
  {
   "id": "gh:justworks:8179994",
@@ -1929,7 +1769,7 @@
   "focus": "backend",
   "jd_file": "data/jd/gh-justworks-8179994.md",
   "first_seen": "2026-10-16",
-  "last_seen": "2026-12-14"
+  "last_seen": "2026-12-15"
  },
  {
   "id": "gh:stripe:8238489",
@@ -1951,7 +1791,7 @@
   "focus": "backend",
   "jd_file": "data/jd/gh-stripe-8238489.md",
   "first_seen": "2026-10-16",
-  "last_seen": "2026-12-14"
+  "last_seen": "2026-12-15"
  },
  {
   "id": "gh:betterment:8289780",
@@ -1990,7 +1830,7 @@
   "focus": "backend",
   "jd_file": "data/jd/gh-betterment-8289780.md",
   "first_seen": "2026-10-20",
-  "last_seen": "2026-12-14"
+  "last_seen": "2026-12-15"
  },
  {
   "id": "gh:figma:6138981004",
@@ -2026,7 +1866,7 @@
   "focus": "backend",
   "jd_file": "data/jd/gh-figma-6138981004.md",
   "first_seen": "2026-10-20",
-  "last_seen": "2026-12-14"
+  "last_seen": "2026-12-15"
  },
  {
   "id": "gh:figma:6224661004",
@@ -2062,7 +1902,7 @@
   "focus": "backend",
   "jd_file": "data/jd/gh-figma-6224661004.md",
   "first_seen": "2026-10-20",
-  "last_seen": "2026-12-14"
+  "last_seen": "2026-12-15"
  },
  {
   "id": "gh:figma:6223657004",
@@ -2098,7 +1938,7 @@
   "focus": "backend",
   "jd_file": "data/jd/gh-figma-6223657004.md",
   "first_seen": "2026-10-20",
-  "last_seen": "2026-12-14"
+  "last_seen": "2026-12-15"
  },
  {
   "id": "gh:stripe:8282169",
@@ -2120,7 +1960,7 @@
   "focus": "backend",
   "jd_file": "data/jd/gh-stripe-8282169.md",
   "first_seen": "2026-10-20",
-  "last_seen": "2026-12-14"
+  "last_seen": "2026-12-15"
  },
  {
   "id": "gh:intercom:7541123",
@@ -2142,7 +1982,7 @@
   "focus": "unspecified",
   "jd_file": "data/jd/gh-intercom-7541123.md",
   "first_seen": "2026-10-21",
-  "last_seen": "2026-12-14"
+  "last_seen": "2026-12-15"
  },
  {
   "id": "ab:airwallex:252a825e-ac40-41fa-b12e-dda400167e68",
@@ -2164,7 +2004,7 @@
   "focus": "backend",
   "jd_file": "data/jd/ab-airwallex-252a825e-ac40-41fa-b12e-dda400167e68.md",
   "first_seen": "2026-10-22",
-  "last_seen": "2026-12-14"
+  "last_seen": "2026-12-15"
  },
  {
   "id": "gh:stripe:8256027",
@@ -2188,7 +2028,7 @@
   "focus": "backend",
   "jd_file": "data/jd/gh-stripe-8256027.md",
   "first_seen": "2026-10-22",
-  "last_seen": "2026-12-14"
+  "last_seen": "2026-12-15"
  },
  {
   "id": "gh:stripe:8301946",
@@ -2210,7 +2050,7 @@
   "focus": "backend",
   "jd_file": "data/jd/gh-stripe-8301946.md",
   "first_seen": "2026-10-22",
-  "last_seen": "2026-12-14"
+  "last_seen": "2026-12-15"
  },
  {
   "id": "ab:plaid:229eb28e-a8ab-41a9-97ca-b59c77793d65",
@@ -2232,29 +2072,7 @@
   "focus": "backend",
   "jd_file": "data/jd/ab-plaid-229eb28e-a8ab-41a9-97ca-b59c77793d65.md",
   "first_seen": "2026-10-23",
-  "last_seen": "2026-12-14"
- },
- {
-  "id": "gh:affirm:7701911003",
-  "company": "Affirm",
-  "category": "fintech",
-  "title": "Manager, Software Engineering (Resilience Engineering)",
-  "location": "Remote Canada",
-  "remote_us": false,
-  "url": "https://job-boards.greenhouse.io/affirm/jobs/7701911003",
-  "posted": "2026-12-01",
-  "flags": [],
-  "scope_ok": true,
-  "mgmt_years_required": null,
-  "scope_reason": "",
-  "mgmt_years_preferred": null,
-  "salary_ranges": [],
-  "salary_top": null,
-  "salary_mine": null,
-  "focus": "backend",
-  "jd_file": "data/jd/gh-affirm-7701911003.md",
-  "first_seen": "2026-10-28",
-  "last_seen": "2026-12-14"
+  "last_seen": "2026-12-15"
  },
  {
   "id": "gh:affirm:8043027003",
@@ -2278,7 +2096,7 @@
   "focus": "unspecified",
   "jd_file": "data/jd/gh-affirm-8043027003.md",
   "first_seen": "2026-10-28",
-  "last_seen": "2026-12-14"
+  "last_seen": "2026-12-15"
  },
  {
   "id": "gh:affirm:8043029003",
@@ -2314,7 +2132,7 @@
   "focus": "unspecified",
   "jd_file": "data/jd/gh-affirm-8043029003.md",
   "first_seen": "2026-10-28",
-  "last_seen": "2026-12-14"
+  "last_seen": "2026-12-15"
  },
  {
   "id": "gh:mindbody:4719250006",
@@ -2372,7 +2190,7 @@
   "focus": "both",
   "jd_file": "data/jd/gh-figma-6237757004.md",
   "first_seen": "2026-10-29",
-  "last_seen": "2026-12-14"
+  "last_seen": "2026-12-15"
  },
  {
   "id": "gh:gitlab:8921380002",
@@ -2397,7 +2215,7 @@
   "focus": "backend",
   "jd_file": "data/jd/gh-gitlab-8921380002.md",
   "first_seen": "2026-10-29",
-  "last_seen": "2026-12-14"
+  "last_seen": "2026-12-15"
  },
  {
   "id": "gh:toast:8267171",
@@ -2419,7 +2237,7 @@
   "focus": "backend",
   "jd_file": "data/jd/gh-toast-8267171.md",
   "first_seen": "2026-10-29",
-  "last_seen": "2026-12-14"
+  "last_seen": "2026-12-15"
  },
  {
   "id": "gh:figma:6235282004",
@@ -2455,7 +2273,7 @@
   "focus": "frontend/mobile",
   "jd_file": "data/jd/gh-figma-6235282004.md",
   "first_seen": "2026-10-30",
-  "last_seen": "2026-12-14"
+  "last_seen": "2026-12-15"
  },
  {
   "id": "gh:stripe:8311735",
@@ -2465,7 +2283,7 @@
   "location": "Toronto",
   "remote_us": false,
   "url": "https://stripe.com/jobs/search?gh_jid=8311735",
-  "posted": "2026-11-19",
+  "posted": "2026-12-14",
   "flags": [],
   "scope_ok": true,
   "mgmt_years_required": 5,
@@ -2477,7 +2295,7 @@
   "focus": "backend",
   "jd_file": "data/jd/gh-stripe-8311735.md",
   "first_seen": "2026-10-30",
-  "last_seen": "2026-12-14"
+  "last_seen": "2026-12-15"
  },
  {
   "id": "gh:stripe:8330131",
@@ -2499,7 +2317,7 @@
   "focus": "backend",
   "jd_file": "data/jd/gh-stripe-8330131.md",
   "first_seen": "2026-10-31",
-  "last_seen": "2026-12-14"
+  "last_seen": "2026-12-15"
  },
  {
   "id": "gh:stripe:8346417",
@@ -2523,7 +2341,7 @@
   "focus": "backend",
   "jd_file": "data/jd/gh-stripe-8346417.md",
   "first_seen": "2026-11-03",
-  "last_seen": "2026-12-14"
+  "last_seen": "2026-12-15"
  },
  {
   "id": "ab:plaid:c6d60c71-94f6-4083-a7ab-48a6b8e77f05",
@@ -2545,7 +2363,7 @@
   "focus": "backend",
   "jd_file": "data/jd/ab-plaid-c6d60c71-94f6-4083-a7ab-48a6b8e77f05.md",
   "first_seen": "2026-11-05",
-  "last_seen": "2026-12-14"
+  "last_seen": "2026-12-15"
  },
  {
   "id": "gh:alloy:8935003002",
@@ -2583,7 +2401,7 @@
   "focus": "backend",
   "jd_file": "data/jd/gh-alloy-8935003002.md",
   "first_seen": "2026-11-10",
-  "last_seen": "2026-12-14"
+  "last_seen": "2026-12-15"
  },
  {
   "id": "gh:stripe:8352150",
@@ -2605,7 +2423,7 @@
   "focus": "backend",
   "jd_file": "data/jd/gh-stripe-8352150.md",
   "first_seen": "2026-11-11",
-  "last_seen": "2026-12-14"
+  "last_seen": "2026-12-15"
  },
  {
   "id": "gh:stripe:8350430",
@@ -2630,7 +2448,7 @@
   "focus": "backend",
   "jd_file": "data/jd/gh-stripe-8350430.md",
   "first_seen": "2026-11-12",
-  "last_seen": "2026-12-14"
+  "last_seen": "2026-12-15"
  },
  {
   "id": "gh:alloy:8939896002",
@@ -2670,7 +2488,7 @@
   "focus": "backend",
   "jd_file": "data/jd/gh-alloy-8939896002.md",
   "first_seen": "2026-11-13",
-  "last_seen": "2026-12-14"
+  "last_seen": "2026-12-15"
  },
  {
   "id": "gh:chime:8932327002",
@@ -2708,7 +2526,7 @@
   "focus": "backend",
   "jd_file": "data/jd/gh-chime-8932327002.md",
   "first_seen": "2026-11-14",
-  "last_seen": "2026-12-14"
+  "last_seen": "2026-12-15"
  },
  {
   "id": "gh:simplepractice55:6239692004",
@@ -2718,7 +2536,7 @@
   "location": "United States",
   "remote_us": false,
   "url": "https://www.simplepractice.com/careers/roles/6239692004?gh_jid=6239692004",
-  "posted": "2026-11-20",
+  "posted": "2026-12-14",
   "flags": [
    "fast-paced"
   ],
@@ -2746,7 +2564,7 @@
   "focus": "backend",
   "jd_file": "data/jd/gh-simplepractice55-6239692004.md",
   "first_seen": "2026-11-14",
-  "last_seen": "2026-12-14"
+  "last_seen": "2026-12-15"
  },
  {
   "id": "gh:stripe:8386610",
@@ -2768,7 +2586,7 @@
   "focus": "backend",
   "jd_file": "data/jd/gh-stripe-8386610.md",
   "first_seen": "2026-11-17",
-  "last_seen": "2026-12-14"
+  "last_seen": "2026-12-15"
  },
  {
   "id": "gh:stripe:8383460",
@@ -2790,7 +2608,7 @@
   "focus": "backend",
   "jd_file": "data/jd/gh-stripe-8383460.md",
   "first_seen": "2026-11-17",
-  "last_seen": "2026-12-14"
+  "last_seen": "2026-12-15"
  },
  {
   "id": "gh:affirm:8197744003",
@@ -2812,7 +2630,7 @@
   "focus": "backend",
   "jd_file": "data/jd/gh-affirm-8197744003.md",
   "first_seen": "2026-11-18",
-  "last_seen": "2026-12-14"
+  "last_seen": "2026-12-15"
  },
  {
   "id": "gh:alloy:8626476002",
@@ -2848,7 +2666,7 @@
   "focus": "backend",
   "jd_file": "data/jd/gh-alloy-8626476002.md",
   "first_seen": "2026-11-18",
-  "last_seen": "2026-12-14"
+  "last_seen": "2026-12-15"
  },
  {
   "id": "gh:affirm:8199288003",
@@ -2870,7 +2688,7 @@
   "focus": "unspecified",
   "jd_file": "data/jd/gh-affirm-8199288003.md",
   "first_seen": "2026-11-19",
-  "last_seen": "2026-12-14"
+  "last_seen": "2026-12-15"
  },
  {
   "id": "gh:addepar1:8617386002",
@@ -2892,7 +2710,7 @@
   "focus": "backend",
   "jd_file": "data/jd/gh-addepar1-8617386002.md",
   "first_seen": "2026-11-20",
-  "last_seen": "2026-12-14"
+  "last_seen": "2026-12-15"
  },
  {
   "id": "gh:current81:8410497",
@@ -2928,7 +2746,7 @@
   "focus": "frontend/mobile",
   "jd_file": "data/jd/gh-current81-8410497.md",
   "first_seen": "2026-11-23",
-  "last_seen": "2026-12-14"
+  "last_seen": "2026-12-15"
  },
  {
   "id": "gh:stripe:8407180",
@@ -2950,29 +2768,7 @@
   "focus": "backend",
   "jd_file": "data/jd/gh-stripe-8407180.md",
   "first_seen": "2026-11-23",
-  "last_seen": "2026-12-14"
- },
- {
-  "id": "gh:brex:8963608002",
-  "company": "Brex",
-  "category": "fintech",
-  "title": "Engineering Manager, FinCrime Risk",
-  "location": "San Francisco, California, United States",
-  "remote_us": false,
-  "url": "https://www.brex.com/careers/8963608002?gh_jid=8963608002",
-  "posted": "2026-12-01",
-  "flags": [],
-  "scope_ok": true,
-  "mgmt_years_required": 2,
-  "scope_reason": "",
-  "mgmt_years_preferred": null,
-  "salary_ranges": [],
-  "salary_top": null,
-  "salary_mine": null,
-  "focus": "unspecified",
-  "jd_file": "data/jd/gh-brex-8963608002.md",
-  "first_seen": "2026-11-27",
-  "last_seen": "2026-12-14"
+  "last_seen": "2026-12-15"
  },
  {
   "id": "gh:brex:8963611002",
@@ -2994,16 +2790,16 @@
   "focus": "unspecified",
   "jd_file": "data/jd/gh-brex-8963611002.md",
   "first_seen": "2026-11-27",
-  "last_seen": "2026-12-14"
+  "last_seen": "2026-12-15"
  },
  {
-  "id": "gh:brex:8963610002",
+  "id": "gh:brex:8963608002",
   "company": "Brex",
   "category": "fintech",
   "title": "Engineering Manager, FinCrime Risk",
-  "location": "New York, New York, United States",
+  "location": "San Francisco, California, United States",
   "remote_us": false,
-  "url": "https://www.brex.com/careers/8963610002?gh_jid=8963610002",
+  "url": "https://www.brex.com/careers/8963608002?gh_jid=8963608002",
   "posted": "2026-12-01",
   "flags": [],
   "scope_ok": true,
@@ -3014,9 +2810,9 @@
   "salary_top": null,
   "salary_mine": null,
   "focus": "unspecified",
-  "jd_file": "data/jd/gh-brex-8963610002.md",
+  "jd_file": "data/jd/gh-brex-8963608002.md",
   "first_seen": "2026-11-27",
-  "last_seen": "2026-12-14"
+  "last_seen": "2026-12-15"
  },
  {
   "id": "gh:brex:8963609002",
@@ -3038,7 +2834,29 @@
   "focus": "unspecified",
   "jd_file": "data/jd/gh-brex-8963609002.md",
   "first_seen": "2026-11-27",
-  "last_seen": "2026-12-14"
+  "last_seen": "2026-12-15"
+ },
+ {
+  "id": "gh:brex:8963610002",
+  "company": "Brex",
+  "category": "fintech",
+  "title": "Engineering Manager, FinCrime Risk",
+  "location": "New York, New York, United States",
+  "remote_us": false,
+  "url": "https://www.brex.com/careers/8963610002?gh_jid=8963610002",
+  "posted": "2026-12-01",
+  "flags": [],
+  "scope_ok": true,
+  "mgmt_years_required": 2,
+  "scope_reason": "",
+  "mgmt_years_preferred": null,
+  "salary_ranges": [],
+  "salary_top": null,
+  "salary_mine": null,
+  "focus": "unspecified",
+  "jd_file": "data/jd/gh-brex-8963610002.md",
+  "first_seen": "2026-11-27",
+  "last_seen": "2026-12-15"
  },
  {
   "id": "gh:affirm:8012584003",
@@ -3060,7 +2878,7 @@
   "focus": "unspecified",
   "jd_file": "data/jd/gh-affirm-8012584003.md",
   "first_seen": "2026-12-01",
-  "last_seen": "2026-12-14"
+  "last_seen": "2026-12-15"
  },
  {
   "id": "gh:chime:8788316002",
@@ -3098,7 +2916,7 @@
   "focus": "both",
   "jd_file": "data/jd/gh-chime-8788316002.md",
   "first_seen": "2026-12-01",
-  "last_seen": "2026-12-14"
+  "last_seen": "2026-12-15"
  },
  {
   "id": "gh:gusto:8394496",
@@ -3139,7 +2957,7 @@
   "focus": "backend",
   "jd_file": "data/jd/gh-gusto-8394496.md",
   "first_seen": "2026-12-01",
-  "last_seen": "2026-12-14"
+  "last_seen": "2026-12-15"
  },
  {
   "id": "gh:toast:8405555",
@@ -3163,7 +2981,7 @@
   "focus": "backend",
   "jd_file": "data/jd/gh-toast-8405555.md",
   "first_seen": "2026-12-02",
-  "last_seen": "2026-12-14"
+  "last_seen": "2026-12-15"
  },
  {
   "id": "gh:affirm:8216741003",
@@ -3185,7 +3003,7 @@
   "focus": "backend",
   "jd_file": "data/jd/gh-affirm-8216741003.md",
   "first_seen": "2026-12-05",
-  "last_seen": "2026-12-14"
+  "last_seen": "2026-12-15"
  },
  {
   "id": "ab:headway:64f16aab-5e54-436f-ab1b-c95fa3fb2ffe",
@@ -3207,7 +3025,7 @@
   "focus": "backend",
   "jd_file": "data/jd/ab-headway-64f16aab-5e54-436f-ab1b-c95fa3fb2ffe.md",
   "first_seen": "2026-12-05",
-  "last_seen": "2026-12-14"
+  "last_seen": "2026-12-15"
  },
  {
   "id": "gh:instacart:8458414",
@@ -3246,7 +3064,7 @@
   "focus": "backend",
   "jd_file": "data/jd/gh-instacart-8458414.md",
   "first_seen": "2026-12-08",
-  "last_seen": "2026-12-14"
+  "last_seen": "2026-12-15"
  },
  {
   "id": "gh:toast:8430331",
@@ -3282,7 +3100,7 @@
   "focus": "both",
   "jd_file": "data/jd/gh-toast-8430331.md",
   "first_seen": "2026-12-08",
-  "last_seen": "2026-12-14"
+  "last_seen": "2026-12-15"
  },
  {
   "id": "gh:addepar1:8972724002",
@@ -3304,7 +3122,7 @@
   "focus": "backend",
   "jd_file": "data/jd/gh-addepar1-8972724002.md",
   "first_seen": "2026-12-09",
-  "last_seen": "2026-12-14"
+  "last_seen": "2026-12-15"
  },
  {
   "id": "gh:stripe:8405750",
@@ -3326,7 +3144,7 @@
   "focus": "backend",
   "jd_file": "data/jd/gh-stripe-8405750.md",
   "first_seen": "2026-12-09",
-  "last_seen": "2026-12-14"
+  "last_seen": "2026-12-15"
  },
  {
   "id": "gh:gitlab:8586632002",
@@ -3348,7 +3166,7 @@
   "focus": "both",
   "jd_file": "data/jd/gh-gitlab-8586632002.md",
   "first_seen": "2026-12-10",
-  "last_seen": "2026-12-14"
+  "last_seen": "2026-12-15"
  },
  {
   "id": "ab:plaid:e9d2fe80-a6b2-4de1-b94e-4fbe023c8efc",
@@ -3370,7 +3188,7 @@
   "focus": "backend",
   "jd_file": "data/jd/ab-plaid-e9d2fe80-a6b2-4de1-b94e-4fbe023c8efc.md",
   "first_seen": "2026-12-11",
-  "last_seen": "2026-12-14"
+  "last_seen": "2026-12-15"
  },
  {
   "id": "gh:billcom:6288923004",
@@ -3418,6 +3236,94 @@
   "focus": "backend",
   "jd_file": "data/jd/gh-billcom-6288923004.md",
   "first_seen": "2026-12-12",
-  "last_seen": "2026-12-14"
+  "last_seen": "2026-12-15"
+ },
+ {
+  "id": "gh:intercom:8417722",
+  "company": "Intercom",
+  "category": "rails",
+  "title": "Senior Engineering Manager",
+  "location": "Berlin, Germany",
+  "remote_us": false,
+  "url": "https://job-boards.greenhouse.io/intercom/jobs/8417722",
+  "posted": "2026-12-14",
+  "flags": [],
+  "scope_ok": true,
+  "mgmt_years_required": null,
+  "scope_reason": "",
+  "mgmt_years_preferred": null,
+  "salary_ranges": [],
+  "salary_top": null,
+  "salary_mine": null,
+  "focus": "backend",
+  "jd_file": "data/jd/gh-intercom-8417722.md",
+  "first_seen": "2026-12-15",
+  "last_seen": "2026-12-15"
+ },
+ {
+  "id": "gh:intercom:8485155",
+  "company": "Intercom",
+  "category": "rails",
+  "title": "Senior Engineering Manager",
+  "location": "London, England",
+  "remote_us": false,
+  "url": "https://job-boards.greenhouse.io/intercom/jobs/8485155",
+  "posted": "2026-12-14",
+  "flags": [],
+  "scope_ok": true,
+  "mgmt_years_required": null,
+  "scope_reason": "",
+  "mgmt_years_preferred": null,
+  "salary_ranges": [],
+  "salary_top": null,
+  "salary_mine": null,
+  "focus": "backend",
+  "jd_file": "data/jd/gh-intercom-8485155.md",
+  "first_seen": "2026-12-15",
+  "last_seen": "2026-12-15"
+ },
+ {
+  "id": "gh:intercom:8485156",
+  "company": "Intercom",
+  "category": "rails",
+  "title": "Senior Engineering Manager",
+  "location": "Dublin, Ireland",
+  "remote_us": false,
+  "url": "https://job-boards.greenhouse.io/intercom/jobs/8485156",
+  "posted": "2026-12-14",
+  "flags": [],
+  "scope_ok": true,
+  "mgmt_years_required": null,
+  "scope_reason": "",
+  "mgmt_years_preferred": null,
+  "salary_ranges": [],
+  "salary_top": null,
+  "salary_mine": null,
+  "focus": "backend",
+  "jd_file": "data/jd/gh-intercom-8485156.md",
+  "first_seen": "2026-12-15",
+  "last_seen": "2026-12-15"
+ },
+ {
+  "id": "ab:ramp:fd7189e2-dd3d-49af-a98a-7869a91f0bb1",
+  "company": "Ramp",
+  "category": "fintech",
+  "title": "Software Engineer, Tech Lead Manager, Card Platform",
+  "location": "New York, NY (HQ)",
+  "remote_us": false,
+  "url": "https://jobs.ashbyhq.com/ramp/fd7189e2-dd3d-49af-a98a-7869a91f0bb1",
+  "posted": "2026-12-14",
+  "flags": [],
+  "scope_ok": true,
+  "mgmt_years_required": null,
+  "scope_reason": "",
+  "mgmt_years_preferred": null,
+  "salary_ranges": [],
+  "salary_top": null,
+  "salary_mine": null,
+  "focus": "backend",
+  "jd_file": "data/jd/ab-ramp-fd7189e2-dd3d-49af-a98a-7869a91f0bb1.md",
+  "first_seen": "2026-12-15",
+  "last_seen": "2026-12-15"
  }
 ]

@@ -16,9 +16,6 @@ The median Ramp customer saves 7.5% and grows revenue 16% in their first year �
 
 If you want to build systems that directly shape how companies move and manage billions, Ramp is the place to do it.
 
-
-
-
 ABOUT THE ROLE
 
 Ramp is looking for a Tech Lead Manager to lead our Card Platform engineering team. You’ll be both a hands-on individual contributor and a people manager: designing systems, writing and shipping production code, and developing the engineers who build the infrastructure behind Ramp’s one of our core business lines: Cards. How do businesses issue cards and process card transactions?
@@ -28,9 +25,6 @@ Card Platform owns the highly available systems across the card and transaction 
 You’ll help shape the platform for its next 10x of scale and support the expansion of global card issuance. That means evolving systems and abstractions to handle greater transaction volume and more markets while maintaining availability, performance, and financial correctness.
 
 We’re looking for a strong technical lead with experience managing engineers who wants to continue building. You’ll take on challenging design and implementation work yourself while coaching engineers, expanding their ownership, and setting a clear technical direction for the team.
-
-
-
 
 WHAT YOU’LL DO
 
@@ -50,9 +44,6 @@ WHAT YOU’LL DO
 
  - Hire strong engineers and build a culture of sound technical judgment, shared accountability, and ownership of customer outcomes.
 
-
-
-
 WHAT YOU’LL NEED
 
  - A track record as a hands-on technical lead, plus direct experience managing engineers, including coaching, feedback, and career development.
@@ -69,9 +60,6 @@ WHAT YOU’LL NEED
 
  - Sound judgment in making pragmatic trade-offs, communicating technical decisions, and building alignment when requirements or ownership are ambiguous.
 
-
-
-
 NICE TO HAVES
 
  - Experience with card issuing, card networks, or other payments systems.
@@ -79,9 +67,6 @@ NICE TO HAVES
  - Experience scaling platforms to support new markets and geographies.
 
  - A track record of designing and building durable platform abstractions and improving architecture and engineering practices beyond your immediate team.
-
-
-
 
 BENEFITS AVAILABLE TO ALL FULL-TIME RAMP EMPLOYEES (GLOBAL)
 
@@ -94,9 +79,6 @@ BENEFITS AVAILABLE TO ALL FULL-TIME RAMP EMPLOYEES (GLOBAL)
  - Budget for intra-office travel
 
  - Weekly coffee stipend
-
-
-
 
 UNITED STATES
 
@@ -115,9 +97,6 @@ UNITED STATES
  - In-office perks: lunch, snacks, drinks, and more
 
  - Relocation expense coverage to NYC or SF (if needed)
-   
-   
-
 
 CANADA
 
@@ -133,9 +112,6 @@ CANADA
 
  - Employee Assistance Program and virtual care through Lumino Health
 
-
-
-
 UNITED KINGDOM
 
  - Private medical insurance through Freedom Elite
@@ -146,24 +122,14 @@ UNITED KINGDOM
 
  - Parental leave: up to 16 weeks (birthing + bonding) or 8 weeks (bonding only) at 100% pay with additional time available at reduced pay
 
-
-
-
 REFERRAL INSTRUCTIONS
 
 If you are being referred for the role, please contact that person to apply on your behalf.
-
- 
-
 
 OTHER NOTICES
 
 Pursuant to the San Francisco Fair Chance Ordinance, we will consider for employment qualified applicants with arrest and conviction records.
 
- 
-
 Beware of recruiting scams: Ramp will only contact you through official @Ramp.com http://Ramp.com email addresses and will never ask for payment or sensitive personal information during the hiring process.
-
- 
 
 Ramp Applicant Privacy Notice https://ramp.com/legal/applicant-privacy-notice

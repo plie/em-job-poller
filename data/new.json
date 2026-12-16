@@ -1,80 +1,133 @@
 [
  {
-  "id": "gh:intercom:8417722",
-  "company": "Intercom",
+  "id": "gh:instacart:8488077",
+  "company": "Instacart",
   "category": "rails",
-  "title": "Senior Engineering Manager",
-  "location": "Berlin, Germany",
-  "remote_us": false,
-  "url": "https://job-boards.greenhouse.io/intercom/jobs/8417722",
-  "posted": "2026-12-14",
-  "flags": [],
-  "scope_ok": true,
-  "mgmt_years_required": null,
-  "scope_reason": "",
+  "title": "Senior Engineering Manager, ML Infrastructure & Generative AI Platform",
+  "location": "United States - Remote",
+  "remote_us": true,
+  "url": "https://instacart.careers/job/?gh_jid=8488077",
+  "posted": "2026-12-15",
+  "flags": [
+   "in-person events",
+   "fast-paced"
+  ],
+  "scope_ok": false,
+  "mgmt_years_required": 5,
+  "scope_reason": "manages managers",
   "mgmt_years_preferred": null,
-  "salary_ranges": [],
-  "salary_top": null,
-  "salary_mine": null,
+  "salary_ranges": [
+   {
+    "min": 265000,
+    "max": 279500,
+    "label": "base"
+   },
+   {
+    "min": 254000,
+    "max": 268000,
+    "label": "base"
+   },
+   {
+    "min": 243000,
+    "max": 256500,
+    "label": ""
+   },
+   {
+    "min": 221000,
+    "max": 233000,
+    "label": ""
+   }
+  ],
+  "salary_top": {
+   "min": 265000,
+   "max": 279500,
+   "label": "base"
+  },
+  "salary_mine": {
+   "min": 254000,
+   "max": 268000,
+   "label": "base"
+  },
   "focus": "backend",
-  "jd_file": "data/jd/gh-intercom-8417722.md",
-  "first_seen": "2026-12-15",
-  "last_seen": "2026-12-15"
+  "jd_file": "data/jd/gh-instacart-8488077.md",
+  "first_seen": "2026-12-16",
+  "last_seen": "2026-12-16"
  },
  {
-  "id": "gh:intercom:8485155",
-  "company": "Intercom",
-  "category": "rails",
-  "title": "Senior Engineering Manager",
-  "location": "London, England",
-  "remote_us": false,
-  "url": "https://job-boards.greenhouse.io/intercom/jobs/8485155",
-  "posted": "2026-12-14",
-  "flags": [],
-  "scope_ok": true,
-  "mgmt_years_required": null,
-  "scope_reason": "",
-  "mgmt_years_preferred": null,
-  "salary_ranges": [],
-  "salary_top": null,
-  "salary_mine": null,
-  "focus": "backend",
-  "jd_file": "data/jd/gh-intercom-8485155.md",
-  "first_seen": "2026-12-15",
-  "last_seen": "2026-12-15"
- },
- {
-  "id": "gh:intercom:8485156",
-  "company": "Intercom",
-  "category": "rails",
-  "title": "Senior Engineering Manager",
-  "location": "Dublin, Ireland",
-  "remote_us": false,
-  "url": "https://job-boards.greenhouse.io/intercom/jobs/8485156",
-  "posted": "2026-12-14",
-  "flags": [],
-  "scope_ok": true,
-  "mgmt_years_required": null,
-  "scope_reason": "",
-  "mgmt_years_preferred": null,
-  "salary_ranges": [],
-  "salary_top": null,
-  "salary_mine": null,
-  "focus": "backend",
-  "jd_file": "data/jd/gh-intercom-8485156.md",
-  "first_seen": "2026-12-15",
-  "last_seen": "2026-12-15"
- },
- {
-  "id": "ab:ramp:fd7189e2-dd3d-49af-a98a-7869a91f0bb1",
-  "company": "Ramp",
+  "id": "gh:mercury:6293627004",
+  "company": "Mercury",
   "category": "fintech",
-  "title": "Software Engineer, Tech Lead Manager, Card Platform",
-  "location": "New York, NY (HQ)",
-  "remote_us": false,
-  "url": "https://jobs.ashbyhq.com/ramp/fd7189e2-dd3d-49af-a98a-7869a91f0bb1",
-  "posted": "2026-12-14",
+  "title": "Senior Engineering Manager - Fraud",
+  "location": "San Francisco, CA, New York, NY, Portland, OR, or Remote within Canada or United States",
+  "remote_us": true,
+  "url": "https://job-boards.greenhouse.io/mercury/jobs/6293627004",
+  "posted": "2026-12-15",
   "flags": [],
+  "scope_ok": true,
+  "mgmt_years_required": null,
+  "scope_reason": "",
+  "mgmt_years_preferred": null,
+  "salary_ranges": [
+   {
+    "min": 239000,
+    "max": 298800,
+    "label": "base"
+   },
+   {
+    "min": 225900,
+    "max": 282400,
+    "label": ""
+   }
+  ],
+  "salary_top": {
+   "min": 239000,
+   "max": 298800,
+   "label": "base"
+  },
+  "salary_mine": {
+   "min": 225900,
+   "max": 282400,
+   "label": ""
+  },
+  "focus": "unspecified",
+  "jd_file": "data/jd/gh-mercury-6293627004.md",
+  "first_seen": "2026-12-16",
+  "last_seen": "2026-12-16"
+ },
+ {
+  "id": "ab:rho:8ba04551-8f86-4c6b-8728-4187fe8626e5",
+  "company": "Rho",
+  "category": "fintech",
+  "title": "Engineering Manager",
+  "location": "Belgrade",
+  "remote_us": true,
+  "url": "https://jobs.ashbyhq.com/rho/8ba04551-8f86-4c6b-8728-4187fe8626e5",
+  "posted": "2026-12-16",
+  "flags": [],
+  "scope_ok": true,
+  "mgmt_years_required": 2,
+  "scope_reason": "",
+  "mgmt_years_preferred": null,
+  "salary_ranges": [],
+  "salary_top": null,
+  "salary_mine": null,
+  "focus": "backend",
+  "jd_file": "data/jd/ab-rho-8ba04551-8f86-4c6b-8728-4187fe8626e5.md",
+  "first_seen": "2026-12-16",
+  "last_seen": "2026-12-16"
+ },
+ {
+  "id": "gh:affirm:8228625003",
+  "company": "Affirm",
+  "category": "fintech",
+  "title": "Manager, Software Engineering (Servicing Platforms)",
+  "location": "Remote Canada",
+  "remote_us": false,
+  "url": "https://job-boards.greenhouse.io/affirm/jobs/8228625003",
+  "posted": "2026-12-15",
+  "flags": [
+   "navigate ambiguity"
+  ],
   "scope_ok": true,
   "mgmt_years_required": null,
   "scope_reason": "",
@@ -82,9 +135,111 @@
   "salary_ranges": [],
   "salary_top": null,
   "salary_mine": null,
+  "focus": "unspecified",
+  "jd_file": "data/jd/gh-affirm-8228625003.md",
+  "first_seen": "2026-12-16",
+  "last_seen": "2026-12-16"
+ },
+ {
+  "id": "gh:instacart:8488266",
+  "company": "Instacart",
+  "category": "rails",
+  "title": "Senior Engineering Manager, CV Platform",
+  "location": "Israel - Remote",
+  "remote_us": false,
+  "url": "https://instacart.careers/job/?gh_jid=8488266",
+  "posted": "2026-12-15",
+  "flags": [
+   "in-person events",
+   "on-call rotation"
+  ],
+  "scope_ok": false,
+  "mgmt_years_required": 5,
+  "scope_reason": "manages managers",
+  "mgmt_years_preferred": null,
+  "salary_ranges": [],
+  "salary_top": null,
+  "salary_mine": null,
   "focus": "backend",
-  "jd_file": "data/jd/ab-ramp-fd7189e2-dd3d-49af-a98a-7869a91f0bb1.md",
-  "first_seen": "2026-12-15",
-  "last_seen": "2026-12-15"
+  "jd_file": "data/jd/gh-instacart-8488266.md",
+  "first_seen": "2026-12-16",
+  "last_seen": "2026-12-16"
+ },
+ {
+  "id": "gh:instacart:8488078",
+  "company": "Instacart",
+  "category": "rails",
+  "title": "Senior Engineering Manager, ML Infrastructure & Generative AI Platform",
+  "location": "Canada - Remote (ON, AB, BC, or NS Only)",
+  "remote_us": false,
+  "url": "https://instacart.careers/job/?gh_jid=8488078",
+  "posted": "2026-12-15",
+  "flags": [
+   "in-person events",
+   "fast-paced"
+  ],
+  "scope_ok": false,
+  "mgmt_years_required": 5,
+  "scope_reason": "manages managers",
+  "mgmt_years_preferred": null,
+  "salary_ranges": [
+   {
+    "min": 229000,
+    "max": 241500,
+    "label": "base"
+   }
+  ],
+  "salary_top": {
+   "min": 229000,
+   "max": 241500,
+   "label": "base"
+  },
+  "salary_mine": {
+   "min": 229000,
+   "max": 241500,
+   "label": "base"
+  },
+  "focus": "backend",
+  "jd_file": "data/jd/gh-instacart-8488078.md",
+  "first_seen": "2026-12-16",
+  "last_seen": "2026-12-16"
+ },
+ {
+  "id": "gh:zuora:8485782",
+  "company": "Zuora",
+  "category": "fintech",
+  "title": "Engineering Manager, Agentic Products",
+  "location": "Foster City, California, United States",
+  "remote_us": false,
+  "url": "https://boards.greenhouse.io/zuora/jobs/8485782?gh_jid=8485782",
+  "posted": "2026-12-15",
+  "flags": [
+   "player-coach"
+  ],
+  "scope_ok": false,
+  "mgmt_years_required": 8,
+  "scope_reason": "asks 8+ years managing",
+  "mgmt_years_preferred": null,
+  "salary_ranges": [
+   {
+    "min": 197200,
+    "max": 271150,
+    "label": "base"
+   }
+  ],
+  "salary_top": {
+   "min": 197200,
+   "max": 271150,
+   "label": "base"
+  },
+  "salary_mine": {
+   "min": 197200,
+   "max": 271150,
+   "label": "base"
+  },
+  "focus": "backend",
+  "jd_file": "data/jd/gh-zuora-8485782.md",
+  "first_seen": "2026-12-16",
+  "last_seen": "2026-12-16"
  }
 ]

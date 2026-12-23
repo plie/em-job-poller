@@ -1,1 +1,160 @@
-[]
+[
+ {
+  "id": "gh:coinbase:8507335",
+  "company": "Coinbase",
+  "category": "rails",
+  "title": "Engineering Manager, TRUST & Travel Rule",
+  "location": "Remote - USA",
+  "remote_us": true,
+  "url": "https://www.coinbase.com/careers/positions/8507335?gh_jid=8507335",
+  "posted": "2026-12-22",
+  "flags": [
+   "not remote-only"
+  ],
+  "scope_ok": true,
+  "mgmt_years_required": null,
+  "scope_reason": "",
+  "mgmt_years_preferred": null,
+  "salary_ranges": [
+   {
+    "min": 218025,
+    "max": 256500,
+    "label": "base"
+   }
+  ],
+  "salary_top": {
+   "min": 218025,
+   "max": 256500,
+   "label": "base"
+  },
+  "salary_mine": {
+   "min": 218025,
+   "max": 256500,
+   "label": "base"
+  },
+  "focus": "backend",
+  "jd_file": "data/jd/gh-coinbase-8507335.md",
+  "first_seen": "2026-12-23",
+  "last_seen": "2026-12-23"
+ },
+ {
+  "id": "gh:coinbase:8507347",
+  "company": "Coinbase",
+  "category": "rails",
+  "title": "Senior Engineering Manager, Coinbase Business",
+  "location": "Remote - USA",
+  "remote_us": true,
+  "url": "https://www.coinbase.com/careers/positions/8507347?gh_jid=8507347",
+  "posted": "2026-12-22",
+  "flags": [
+   "not remote-only"
+  ],
+  "scope_ok": true,
+  "mgmt_years_required": null,
+  "scope_reason": "",
+  "mgmt_years_preferred": null,
+  "salary_ranges": [
+   {
+    "min": 253895,
+    "max": 298700,
+    "label": "base"
+   }
+  ],
+  "salary_top": {
+   "min": 253895,
+   "max": 298700,
+   "label": "base"
+  },
+  "salary_mine": {
+   "min": 253895,
+   "max": 298700,
+   "label": "base"
+  },
+  "focus": "backend",
+  "jd_file": "data/jd/gh-coinbase-8507347.md",
+  "first_seen": "2026-12-23",
+  "last_seen": "2026-12-23"
+ },
+ {
+  "id": "gh:robinhood:8506240",
+  "company": "Robinhood",
+  "category": "fintech",
+  "title": "Engineering Manager, Margin Investing",
+  "location": "Toronto, Canada",
+  "remote_us": false,
+  "url": "https://boards.greenhouse.io/robinhood/jobs/8506240?t=gh_src=&gh_jid=8506240",
+  "posted": "2026-12-23",
+  "flags": [],
+  "scope_ok": true,
+  "mgmt_years_required": 2,
+  "scope_reason": "",
+  "mgmt_years_preferred": null,
+  "salary_ranges": [
+   {
+    "min": 200000,
+    "max": 235000,
+    "label": "base"
+   }
+  ],
+  "salary_top": {
+   "min": 200000,
+   "max": 235000,
+   "label": "base"
+  },
+  "salary_mine": {
+   "min": 200000,
+   "max": 235000,
+   "label": "base"
+  },
+  "focus": "unspecified",
+  "jd_file": "data/jd/gh-robinhood-8506240.md",
+  "first_seen": "2026-12-23",
+  "last_seen": "2026-12-23"
+ },
+ {
+  "id": "gh:robinhood:8506238",
+  "company": "Robinhood",
+  "category": "fintech",
+  "title": "Engineering Manager, Margin Investing",
+  "location": "New York, NY",
+  "remote_us": false,
+  "url": "https://boards.greenhouse.io/robinhood/jobs/8506238?t=gh_src=&gh_jid=8506238",
+  "posted": "2026-12-23",
+  "flags": [],
+  "scope_ok": true,
+  "mgmt_years_required": 2,
+  "scope_reason": "",
+  "mgmt_years_preferred": null,
+  "salary_ranges": [
+   {
+    "min": 230000,
+    "max": 270000,
+    "label": "base"
+   },
+   {
+    "min": 203000,
+    "max": 238000,
+    "label": "new york"
+   },
+   {
+    "min": 180000,
+    "max": 211000,
+    "label": "zone 3"
+   }
+  ],
+  "salary_top": {
+   "min": 230000,
+   "max": 270000,
+   "label": "base"
+  },
+  "salary_mine": {
+   "min": 203000,
+   "max": 238000,
+   "label": "new york"
+  },
+  "focus": "unspecified",
+  "jd_file": "data/jd/gh-robinhood-8506238.md",
+  "first_seen": "2026-12-23",
+  "last_seen": "2026-12-23"
+ }
+]

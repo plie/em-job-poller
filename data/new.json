@@ -1,1 +1,48 @@
-[]
+[
+ {
+  "id": "gh:housecall:6310078004",
+  "company": "Housecall Pro",
+  "category": "vertical-saas",
+  "title": "Senior Mobile Engineering Manager - Brazil",
+  "location": "Brazil",
+  "remote_us": false,
+  "url": "https://www.housecallpro.com/careers/open-positions/?gh_jid=6310078004",
+  "posted": "2026-12-30",
+  "flags": [],
+  "scope_ok": true,
+  "mgmt_years_required": 5,
+  "scope_reason": "",
+  "mgmt_years_preferred": null,
+  "salary_ranges": [],
+  "salary_top": null,
+  "salary_mine": null,
+  "focus": "frontend/mobile",
+  "jd_file": "data/jd/gh-housecall-6310078004.md",
+  "first_seen": "2026-12-31",
+  "last_seen": "2026-12-31"
+ },
+ {
+  "id": "ab:moderntreasury:9ef06339-8e6e-4f67-9d43-1e24e44e1c5a",
+  "company": "Modern Treasury",
+  "category": "fintech",
+  "title": "Engineering Manager",
+  "location": "San Francisco",
+  "remote_us": false,
+  "url": "https://jobs.ashbyhq.com/moderntreasury/9ef06339-8e6e-4f67-9d43-1e24e44e1c5a",
+  "posted": "2026-12-30",
+  "flags": [
+   "player-coach"
+  ],
+  "scope_ok": true,
+  "mgmt_years_required": 5,
+  "scope_reason": "",
+  "mgmt_years_preferred": null,
+  "salary_ranges": [],
+  "salary_top": null,
+  "salary_mine": null,
+  "focus": "backend",
+  "jd_file": "data/jd/ab-moderntreasury-9ef06339-8e6e-4f67-9d43-1e24e44e1c5a.md",
+  "first_seen": "2026-12-31",
+  "last_seen": "2026-12-31"
+ }
+]
